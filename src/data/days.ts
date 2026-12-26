@@ -1,0 +1,88 @@
+import type { DayDefinition } from '../types/experience';
+
+export const VALENTINE_DAYS: readonly DayDefinition[] = [
+  {
+    id: 'rose',
+    numeral: '01',
+    index: 1,
+    name: 'Rose',
+    chapterTitle: 'Gather',
+    dateLabel: '07 February',
+    implemented: true,
+    teaser: 'A single velvet bloom drawn close from the dark, carrying the first word.',
+  },
+  {
+    id: 'propose',
+    numeral: '02',
+    index: 2,
+    name: 'Propose',
+    chapterTitle: 'Ask',
+    dateLabel: '08 February',
+    implemented: false,
+    teaser: 'Sealed until the second evening. A question held in gold light.',
+  },
+  {
+    id: 'chocolate',
+    numeral: '03',
+    index: 3,
+    name: 'Chocolate',
+    chapterTitle: 'Indulge',
+    dateLabel: '09 February',
+    implemented: false,
+    teaser: 'Sealed until the third evening. Warmth, cacao, and quiet sweetness.',
+  },
+  {
+    id: 'teddy',
+    numeral: '04',
+    index: 4,
+    name: 'Teddy',
+    chapterTitle: 'Keep',
+    dateLabel: '10 February',
+    implemented: false,
+    teaser: 'Sealed until the fourth evening. A keepsake meant to stay close.',
+  },
+  {
+    id: 'promise',
+    numeral: '05',
+    index: 5,
+    name: 'Promise',
+    chapterTitle: 'Vow',
+    dateLabel: '11 February',
+    implemented: false,
+    teaser: 'Sealed until the fifth evening. Words etched gently in champagne ink.',
+  },
+  {
+    id: 'hug',
+    numeral: '06',
+    index: 6,
+    name: 'Hug',
+    chapterTitle: 'Hold',
+    dateLabel: '12 February',
+    implemented: false,
+    teaser: 'Sealed until the sixth evening. Distance narrowing to a heartbeat.',
+  },
+  {
+    id: 'kiss',
+    numeral: '07',
+    index: 7,
+    name: 'Kiss',
+    chapterTitle: 'Linger',
+    dateLabel: '13 February',
+    implemented: false,
+    teaser: 'Sealed until the seventh evening. Candlelight softened to a whisper.',
+  },
+  {
+    id: 'valentine',
+    numeral: '08',
+    index: 8,
+    name: 'Valentine',
+    chapterTitle: 'Always',
+    dateLabel: '14 February',
+    implemented: false,
+    teaser: 'Sealed until the final evening. Silk light, all seven chapters gathered.',
+  },
+] as const;
+
+export function getDayById(id: string): DayDefinition {
+  return VALENTINE_DAYS.find((day) => day.id === id) ?? VALENTINE_DAYS[0];
+}
